@@ -19,7 +19,7 @@ Obsidian・ブラウザ・macOS 向けの、小さく実用的なツールを作
 | [OrbitTab](https://github.com/crossbeat461-a11y/OrbitTab) | 新タブを司令塔に（AI・付箋） |
 | [K-Tech PowerGuard](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard) | macOS メニューバー型バッテリー通知 |
 | [Cof-folio](https://coffolio-lp.vercel.app/) | コーヒー記録と 4:6 抽出ガイド |
-| [JAN Barcode Generator](https://jancode-psi.vercel.app/) | Excel で JAN バーコード一括作成 |
+| [JAN Barcode Generator](https://github.com/crossbeat461-a11y/jancode) | Excel で JAN バーコード一括作成。[Windows $8](https://buymeacoffee.com/k_tech_studio/e/605204) · [Mac $8](https://buymeacoffee.com/k_tech_studio/e/605228) |
 
 ## 🔗 Links
 
@@ -50,7 +50,7 @@ I make small, practical tools—mostly free—for Obsidian, the browser, and mac
 | [OrbitTab](https://github.com/crossbeat461-a11y/OrbitTab) | New-tab start page with AI and sticky notes |
 | [K-Tech PowerGuard](https://github.com/crossbeat461-a11y/K-Tech-PowerGuard) | Free menu-bar battery app for Mac |
 | [Cof-folio](https://coffolio-lp.vercel.app/) | Coffee log and 4:6 brew guide |
-| [JAN Barcode Generator](https://jancode-psi.vercel.app/) | Batch JAN barcodes in Excel |
+| [JAN Barcode Generator](https://github.com/crossbeat461-a11y/jancode) | Batch JAN barcodes in Excel. [Windows $8](https://buymeacoffee.com/k_tech_studio/e/605204) · [Mac $8](https://buymeacoffee.com/k_tech_studio/e/605228) |
 
 ## 🔗 Links
 
