@@ -1,8 +1,8 @@
 # 👋 Hello, I'm K-Tech Lab
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_studio)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_lab)
 
-**Portfolio:** [k-techlab.com](https://k-techlab.com/) · **Support:** [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+**Portfolio:** [k-techlab.com](https://k-techlab.com/) · **Support:** [Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 <details open>
 <summary>🇯🇵 日本語 (Japanese)</summary>
@@ -23,7 +23,7 @@ Obsidian・ブラウザ・macOS 向けの、小さく実用的なツールを作
 | [OrbitTab](https://k-techlab.com/orbittab/) | 新タブを司令塔に（AI・付箋） |
 | [K-Tech PowerGuard](https://k-techlab.com/powerguard/) | macOS メニューバー型バッテリー通知 |
 | [Cof-folio](https://k-techlab.com/cof-folio/) | コーヒー記録と 4:6 抽出ガイド |
-| [JAN Barcode Generator](https://k-techlab.com/jan/) | Excel で JAN バーコード一括作成。[Windows $8](https://buymeacoffee.com/k_tech_studio/e/605204) · [Mac $8](https://buymeacoffee.com/k_tech_studio/e/605228) · [日本語 Windows](https://note.com/ktech_dev/n/nf2fc9e3e7bc0) · [日本語 Mac](https://note.com/ktech_dev/n/n2de43b9c2950) |
+| [JAN Barcode Generator](https://k-techlab.com/jan/) | Excel で JAN バーコード一括作成。[Windows $8](https://buymeacoffee.com/k_tech_lab/e/605204) · [Mac $8](https://buymeacoffee.com/k_tech_lab/e/605228) · [日本語 Windows](https://note.com/ktech_dev/n/nf2fc9e3e7bc0) · [日本語 Mac](https://note.com/ktech_dev/n/n2de43b9c2950) |
 
 ## 🔗 Links
 
@@ -35,7 +35,7 @@ Obsidian・ブラウザ・macOS 向けの、小さく実用的なツールを作
 
 使ってくれた方へのお礼です。無理のない範囲でどうぞ。
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 </details>
 
@@ -58,7 +58,7 @@ I make small, practical tools—mostly free—for Obsidian, the browser, and mac
 | [OrbitTab](https://k-techlab.com/en/orbit/) | New-tab page with AI access and sticky notes |
 | [K-Tech PowerGuard](https://k-techlab.com/en/ktech-powerguard/) | Menu-bar battery alerts for Mac |
 | [Cof-folio](https://k-techlab.com/en/cofolio/) | Coffee log and 4:6 brew guide |
-| [JAN Barcode Generator](https://k-techlab.com/en/jan-barcode/) | Batch JAN barcodes in Excel. [Windows $8](https://buymeacoffee.com/k_tech_studio/e/605204) · [Mac $8](https://buymeacoffee.com/k_tech_studio/e/605228) · [Japanese Windows](https://note.com/ktech_dev/n/nf2fc9e3e7bc0) · [Japanese Mac](https://note.com/ktech_dev/n/n2de43b9c2950) |
+| [JAN Barcode Generator](https://k-techlab.com/en/jan-barcode/) | Batch JAN barcodes in Excel. [Windows $8](https://buymeacoffee.com/k_tech_lab/e/605204) · [Mac $8](https://buymeacoffee.com/k_tech_lab/e/605228) · [Japanese Windows](https://note.com/ktech_dev/n/nf2fc9e3e7bc0) · [Japanese Mac](https://note.com/ktech_dev/n/n2de43b9c2950) |
 
 ## 🔗 Links
 
@@ -70,6 +70,6 @@ I make small, practical tools—mostly free—for Obsidian, the browser, and mac
 
 If one of these helped you, a coffee is more than enough. Thank you for being here.
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 </details>
